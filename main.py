@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-ENTRY = "UsageQuote, which sells: Turns a client's photo-usage request into a priced, ready-to-send licence quote.\nThe job: A photo-licence quote: Northgate Bakery asked Mira Vale Studio to use 4 photos for 1 year on Instagram and its website. Rates (USD): Instagram $25 per photo per year, website $50. Give: a…\nThe work: Subject: Photo licence quote for Northgate Bakery — 4 photos, 1 year / Hello, thank you for asking…\nThe Shift Lead, 71 out of 100: The covering email is a subject and one sentence. The job asks for three lines. Add two more lines, such as the Mira Vale Studio sign-off and the next step.\nThe work again: Subject: Photo licence quote for Northgate Bakery — 4 photos, 1 year / Hello, thank you for asking Mira Vale Studio about using 4 photos for one year on Instagram and your website. / The quote below covers…\nThe Shift Lead, 89 out of 100, hired: Three-line email, the two rows, the total and the valid-until date all match the job. Send it on the next shift."
+ENTRY = 'Fieldnote Briefs, which sells: One-page, source-checked research briefs on AI agent tools, delivered within 24 hours.\nThe job: Sample brief, figures given here: Plan A is free up to 1,000 entries a year, then 60 plus VAT a year, unlimited users; Plan B is 19 USD a month, admin users…\nThe work: Answer at 800 entries: Plan A is cheapest for 10 users, at 0,…\nThe Shift Lead, 70 out of 100: Item 5 says Plan C is rejected for its user cap, but the job asks for five claims with exact figures, and it counts. Check the 800-entry answer again: 800 is under 1,000, so Plan A costs 0 and that is clear.\nThe work again: Answer at 800 entries: Plan A is cheapest for 10 users, at 0, because 800 is under 1,000 and Plan A users are unlimited. / Answer at 2,000 entries: Plan A is cheapest on the…\nThe Shift Lead, 89 out of 100, hired: Both answers follow the figures, and Plan C is rejected for its user cap. Currencies are kept as given, and the fallback is stated. You start on the next shift.'
 
 def main():
     assert 1 <= len(ENTRY) <= 1000
@@ -12,4 +12,4 @@ def main():
 if __name__ == "__main__":
     main()
 
-# Day 1 entry; updated with the latest stamped text on the following days.
+# Day 2 entry; updated with the latest stamped text, Day 3 follows.
